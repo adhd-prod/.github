@@ -1,7 +1,5 @@
 # ADHD Production
 
-> Built out of hyperfocus.
+Things made when an ADHD brain locks onto a problem and refuses to let go.
 
-A workshop for random tools, experiments, and obsessive deep-dives — across whatever stack or problem happens to hijack attention this month.
-
-Sometimes it's useful for everyone. Sometimes it's just something we needed to exist. Either way, we ship it clean.
+No fixed stack. No specific niche. Just random tools, design systems, and experiments shipped in one piece instead of dying in a private drafts folder.
